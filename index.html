@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2 Pengembangan Aplikasi WEB</title>
+    <style>
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #003366; 
+            color: white;
+            padding: 20px;
+            text-align: center;
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+        }
+        header .logo {
+            height: 60px; 
+            margin-right: 20px; 
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em; 
+        }
+        header p {
+            margin-top: 5px;
+            font-size: 0.9em;
+            position: absolute; 
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap; 
+        }
+       
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        nav {
+            background-color: #004080;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main, aside {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        thead {
+            background-color: #e9ecef;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src=" ITERA.jpg" alt="Logo ITERA" class="logo">
+        <div class="header-content">
+            <h1>Institut Teknologi Sumatera (ITERA)</h1>
+            <p>Jalan Terusan Ryacudu, Way Huwi, Kecamatan Jati Agung, Kabupaten Lampung Selatan</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="berita.html">Berita ITERA</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main>
+            <section>
+                <h2>Selamat Datang di Kampus Terbaik di Sumatera</h2>
+                <p>
+                    Institut Teknologi Sumatera (ITERA) adalah sebuah perguruan tinggi negeri yang berkedudukan di antara Kabupaten Lampung Selatan, Lampung, Indonesia.
+                    ITERA didirikan berdasarkan Peraturan Presiden Nomor 124 Tahun 2014 tentang Pendirian Institut Teknologi Sumatera pada tanggal 6 Oktober 2014.
+                    ITERA mengemban amanah untuk menjadi motor penggerak kemajuan di Pulau Sumatera dengan fokus pada pengembangan ilmu pengetahuan, dan teknologi.
+                </p>
+            </section>
+
+            <section id="prodi">
+                <h2>Daftar Jurusan dan Program Studi</h2>
+                <p>Berikut adalah beberapa program studi yang tersedia di ITERA:</p>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fakultas</th>
+                            <th>Program Studi</th>
+                            <th>Jenjang</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Fakultas Sains</td>
+                            <td>Fisika</td>
+                            <td>S1</td>
+                        </tr>
+                        <tr>
+                            <td>Matematika</td>
+                            <td>S1</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Fakultas Teknologi Infrastruktur dan Kewilayahan</td>
+                            <td>Teknik Sipil</td>
+                            <td>S1</td>
+                        </tr>
+                        <tr>
+                            <td>Perencanaan Wilayah dan Kota</td>
+                            <td>S1</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Fakultas Teknologi Industri</td>
+                            <td>Teknik Informatika</td>
+                            <td>S1</td>
+                        </tr>
+                        <tr>
+                            <td>Teknik Elektro</td>
+                            <td>S1</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+    </div>
+
+    <footer id="kontak">
+        <p>&copy; 2025 Institut Teknologi Sumatera</p>
+        <p>Tugas 2 - Pengembangan Aplikasi Web</p>
+    </footer>
+
+</body>
+</html>
